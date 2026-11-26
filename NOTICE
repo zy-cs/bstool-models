@@ -1,0 +1,36 @@
+bstool-models — 第三方模型版权与来源声明
+==========================================
+
+本仓库（bstool-models）为「国网标书转双层」专家包提供 OCR 模型包的镜像下载，
+内容全部来自第三方开源项目，本仓库不是权利方，也不代表上游背书。
+
+1. 上游来源
+   - 项目：Datalab indra-ocr
+   - 仓库：https://huggingface.co/datalab-to/indra-ocr
+   - 版本：tag v1.1.0
+   - 抓取日期：2026-11-26
+
+2. 权利归属
+   - 推理代码（Python 包 indra_ocr）：Apache License 2.0
+   - 模型权重（*.onnx / *.npz / meta.json）：modified OpenRAIL-M
+     全文见 LICENSE-OpenRAIL-M.txt（与上游 LICENSE 文件一致）
+
+3. 本仓库所做的修改（仅打包，不改权重）
+   - 将上游 11 个模型文件重新打包为 indra_models_v1.1.0.zip
+   - 新增 manifest.json：记录每个文件的 SHA256 与字节数，供下载端校验
+   - 未修改、未量化、未裁剪、未重命名任何权重文件内容
+
+4. 完整性
+   - 整包 SHA256：8acb0a019c187650ab683caba187db4003752d9dfe5d65ebcede7f2ad4ad009b
+   - 大小：53342503 字节
+   - 包内逐文件 SHA256 见 manifest.json
+
+5. 使用与再分发义务（摘要，以 LICENSE-OpenRAIL-M.txt 全文为准）
+   - 允许商业使用与再分发，但须随附本许可全文
+   - 须保留本 NOTICE 与来源说明，注明是否修改
+   - 不得移除或放宽协议中的 Use Restrictions
+   - 不得暗示上游作者对本仓库、下游产品提供担保或背书
+   - 权重按「现状」提供，无任何明示或默示担保
+
+6. 联系方式
+   - zyg917@163.com
